@@ -1,0 +1,8 @@
+# A throwaway Oracle database for the lab. The passwords are for this local copy only.
+services:
+  oracle:
+    image: ghcr.io/gvenzl/oracle-free:slim-faststart
+    container_name: sql-lab
+    environment:
+      ORACLE_PASSWORD: LabOnly_1
+    ports: ["127.0.0.1:1521:1521"]
